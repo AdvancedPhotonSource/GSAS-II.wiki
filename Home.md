@@ -1,3 +1,3 @@
 Welcome to the GSAS-II wiki!
 
-[Useful Links](UsefulLinks)
+[Useful Links for GitHub](Useful-GitHub-Links)
